@@ -1,5 +1,8 @@
 node_modules/
 .env
-
+server.stderr.log
+server.stdout.log
+node_modules/
+.env
 
 
